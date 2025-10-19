@@ -1,0 +1,68 @@
+.clinic-bckground{
+    width: 100%;
+    height: 35vh;
+    margin-top: 100px;
+    background-image: url(../images/modern-healthcare-approach-doctors-using-tablets-records.jpg);
+    background-size: cover;
+}
+.clinic-bckground-overlay{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 100%;
+    width: 100%;
+}
+.booking-quote{
+    color: rgb(216, 216, 216);
+    margin-left: 15%;
+    padding-top: 4%;
+    font-size: 40px;
+    font-family:cursive;
+}
+
+
+.drs-sec{
+    width: 60%;
+    margin: auto;
+}
+.drs-container{
+    justify-content: space-between;
+    margin: 90px 0;
+}
+.dr{
+    width: 47%;
+    min-height: 550px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    border-radius: 30px;
+}
+.dr-img{
+    width: 90%;
+    height: 400px;
+    background-size: cover;
+    margin: auto;
+    border-radius: 20px;
+}
+.book-btn-container{
+    width: 40%;
+    margin: auto;
+    margin-top: -17px;
+    margin-bottom: 10px;
+}
+.book-btn{
+    width: 100%;
+    height: 40px;
+    background-color: #27548A;
+    color: aliceblue;
+    border-radius: 20px;
+    border: none;
+    transition: 0.5s;
+}
+.book-btn:hover{
+    background-color: rgb(186, 186, 186);
+    color: #27548A;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.dr-img-1{
+    background-image: url(../images/portrait-3d-male-doctor.jpg);
+}
+.dr-img-2{
+    background-image: url(../images/portrait-3d-female-doctor.jpg);
+}

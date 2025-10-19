@@ -1,0 +1,29 @@
+main{
+    margin-top: 15%;
+}
+.account-pages{
+    list-style: none;
+    width: 25%;
+    justify-content: space-between;
+}
+.account-pages a{
+    text-decoration: none;
+    color: #27548A;
+    font-size: 20px;
+}
+.manage-container{
+    padding-left: 31px;
+}
+.bookings-pages{
+    list-style: none;
+    width: 30%;
+    justify-content: space-between;
+}
+.bookings-pages a{
+    text-decoration: none;
+    color: rgb(39, 39, 39);
+    font-size: 20px;
+}
+.bookings-content{
+    min-height: 60vh;
+}

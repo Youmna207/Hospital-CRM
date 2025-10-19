@@ -1,0 +1,122 @@
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+.profile-pic {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.show {
+    display: block;
+}
+.profile-pic{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+.services-sec{
+    margin-top: 5%;
+    background-color: #e0e0e0;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.ourservices-container{
+    justify-content: space-between;
+}
+.services-quote-container{
+    padding-top: 40px;
+}
+.services-bckground{
+    width: 100%;
+    height: 60vh;
+    background-image: url(../images/authentication-standing-physician-stylish-icons.jpg);
+    background-size: cover;
+    border-radius: 20px;
+}
+.services-bckground-overlay{
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 100%;
+    width: 100%;
+}
+.services-title{
+    color: #0f3665;
+    font-size: 57px;
+    text-shadow: 5px 5px 10px rgb(111, 111, 111);
+}
+.services-quote-p{
+    font-size: 23px;
+    color: rgba(0, 0, 0, 0.8);
+}
+.service-2{
+    margin-top: 70px;
+}
+.clinical-sec{
+    min-height: 100vh;
+    width: 100%;
+    margin-top: 5%;
+}
+.clinical-bckground{
+    background-image: url(../images/Clinical\ Services\ \(1\).png);
+    background-size: cover;
+    border-radius: 20px;
+    height: 400px;
+    width: 100%;
+}
+.clinical-services-container{
+    justify-content: space-evenly;
+}
+.clinical-service{
+    width:22%;
+    background-color: #eaeaea;
+    border-radius: 10px;
+    padding: 0 5px 5px 5px;
+    position: relative;
+    margin-top: -35px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+}
+.clinical-service-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    z-index: 2;
+    margin-top: -35px;
+}
+.services-book-btn{
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    transition: 0.5s;
+    border: 2px;
+    border-style: solid;
+    border-color: #123968;
+    background-color: #123968;
+    font-size: 18px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    color: aliceblue;
+}
+.services-book-btn:hover{
+    background-color: rgb(228, 228, 228);
+    color: #123968;
+}
+.academic-service-1{
+    margin-left: 9%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    background-color: rgb(248, 248, 248);
+    width: 80%;
+}
+.academic-service-2{
+    margin-left: 30%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    background-color: rgb(248, 248, 248);
+}
+.academic-service-img{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+

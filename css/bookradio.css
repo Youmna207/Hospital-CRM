@@ -1,0 +1,91 @@
+.bookingradio-sec{
+    margin-top: 9%;
+    height: 80vh;
+}
+.bookradio-title{
+    color: #27548A;
+    font-size: 45px;
+}
+.bookingradio-container{
+    justify-content: space-between;
+    background-color: rgb(228, 227, 227);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    border-radius: 25px;
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+.bookingradio-card{
+    width: 55%;
+    height: 100%;
+    margin: auto;
+    background-color: rgb(228, 227, 227);
+    padding-left: 40px;
+    padding-top: 40px;
+    border-radius: 25px;
+    padding-top: 8%;
+}
+
+
+.bookradio-container, .radio-date-container{
+    width: 100%;
+    height: 100px;
+    font-size: 17px;
+}
+.booking-label{
+    color: #172f4c;
+}
+.bookingradio-select{
+    width: 200px;
+    height: 35px;
+    border-radius: 15px;
+    border: 0;
+}
+
+.radio-date-select{
+    margin-left: 19px;
+}
+.bookingradio-btn, .view-bookings-btn{
+    width: 180px;
+    height: 40px;
+    margin-left: 30%;
+    border-radius: 20px;
+    transition: 0.5s;
+    border: 2px;
+    border-style: solid;
+    border-color: #123968;
+    background-color: #123968;
+    font-size: 18px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    color: aliceblue;
+}
+.bookingradio-btn:hover, .view-bookings-btn:hover{
+    background-color: rgb(228, 228, 228);
+    color: #123968;
+}
+.bookingradio-btn{
+    margin-left: 32%;
+}
+
+.bookradio-img-container{
+    width: 45%;
+    height: 100%;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    background-image: url(../images/Helwan\ Booking\ Poster.png);
+    background-size: cover;
+}
+.files-input{
+    width: 300px;
+}
+.emergency-red-p{
+    color: rgb(146, 1, 1);
+}
+.bookingradio-btn a{
+    text-decoration: none;
+    color: aliceblue;
+    transition: 0.5s;
+}
+.bookingradio-btn:hover a{
+    color: #123968;
+}

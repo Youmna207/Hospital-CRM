@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(231, 231, 231);
+}
+
+.login-container, .signup-container{
+    width: 60%;
+    margin: auto;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.7);
+    background-color: rgba(228, 228, 228);
+}
+.login-container{
+    height: 80vh;
+    margin-top: 5%;
+}
+.signup-container{
+    height: 85vh;
+    margin-top: 3%;
+}
+.login-inputs, .signup-inputs{
+    width: 100%;
+    margin: auto;
+}
+.login-input, .signup-input{
+    width: 370px;
+    height: 46px;
+    border-radius: 40px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding-left: 20px;
+}
+.signup-form, .login-form{
+    padding: 40px;
+    border-radius: 25px;
+    width: 45%;
+}
+.login-right-sec,.signup-right-sec, .login-form{
+    padding: 40px;
+    border-radius: 25px;
+}
+.login-form, .signup-form{
+    padding-top: 5%;
+    color: #123968;
+    background-color: rgb(228, 228, 228);
+}
+.input-container{
+    margin-left: 8%;
+    display: flex;
+    width: 100%;
+}
+.input-icon{
+    font-size: 24px;
+}
+.check-container{
+    justify-content: space-around;
+}
+.login-word{
+    margin-top: 50px;
+}
+.login-word, .signup-word{
+    text-shadow: 5px 5px 5px rgb(177, 177, 177);
+}
+
+.login-btn, .signup-btn{
+    margin-left: 19%;
+    width: 250px;
+    height: 45px;
+    border-radius: 25px;
+    transition: 0.5s;
+    border: 2px;
+    border-style: solid;
+    border-color: #123968;
+    background-color: #123968;
+    font-size: 18px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    color: aliceblue;
+}
+.login-btn:hover, .signup-btn:hover{
+    background-color: rgb(228, 228, 228);
+    color: #123968;
+}
+.login-right-sec, .signup-right-sec{
+    background: linear-gradient(10deg,rgba(108, 173, 196, 1) 0%, rgba(39, 101, 177, 0.6) 0%, rgba(18, 57, 104, 1) 100%);
+    color: rgb(228, 228, 228);
+    border-bottom-left-radius: 300px;
+    border-top-left-radius: 300px;
+    width: 55%;
+    box-shadow: 0 4px 8px 8px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.login-h2,.signup-h2{
+    line-height: 50px;
+    font-size: 40px;
+    text-shadow: 5px 3px 5px rgb(0, 0, 0);
+}
+.login-quote,.signup-quote{
+    letter-spacing: 2px;
+    color: rgba(228, 228, 228, 0.8);
+
+}
+
+
+
+

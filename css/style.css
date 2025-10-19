@@ -1,0 +1,357 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.home-main-sec{
+    padding-left: 20px;
+    background-color: rgba(214, 214, 214, 0.8);
+}
+.navbar{
+    background-color: rgb(242, 242, 242);
+}
+.logo-img{
+    width: 220px;
+    margin-top: -25px;
+}
+.nav-ul{
+    display: flex;
+    list-style: none;
+    margin-bottom: -10px;
+}
+.nav-ul li a{
+    text-decoration: none;
+    color: rgb(0, 0, 55);
+    font-size: 19px;
+}
+.dropdown-container{
+    display: none;
+    background-color: rgba(214, 214, 214, 0.8);
+    width: 350px;
+    border-radius: 10px;
+    position: relative;
+}
+.dropdown-container a:hover{
+    font-weight: bold;
+}
+.list-btn-3:hover .dropdown-container{
+    display: flex;
+}
+.dropdown-content a{
+    color: black;
+}
+.list-btn{
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    transition: 0.5s;
+    border-radius: 10px;
+}
+.list-btn-1{
+    width: 80px;
+}
+.list-btn-2{
+    width: 130px;
+}
+.list-btn-3{
+    width: 90px;
+}
+.list-btn-4{
+    width: 90px;
+}
+.list-btn-5{
+    width: 100px;
+}
+.list-btn-6{
+    width: 120px;
+}
+.list-btn:hover{
+    background-color: #27548A;
+}
+.list-btn:hover a{
+    color: aliceblue;
+}
+.username{
+    color: #27548A;
+}
+.username-container{
+    margin-top: 7px;
+}
+
+.profile-pic{
+    width: 70px;
+    height: 70px;
+    border-radius: 35px;
+}
+.login-btn{
+    margin-left: 90px;
+    width: 80px;
+}
+.signup-btn{
+    width: 100px;
+}
+.login-btn,.signup-btn{
+    border-radius: 10px;
+    font-size: 17px;
+    border-color: #27548A;
+    color: #27548A;
+    transition: 0.5s;
+}
+.login-btn:hover,.signup-btn:hover{
+    background-color: #27548A;
+    border: 0;
+    color: aliceblue;
+}
+.main-line{
+    margin-top: -1px;
+}
+.home-quote{
+    width: 40%;
+    height: 100vh;
+    padding-top: 5%;
+}
+.home-bckground{
+    background-image: url(../images/WhatsApp\ Image\ 2025-03-20\ at\ 2.06.01\ AM.jpeg);
+    background-size: cover;
+    width: 60%;
+    height: 100vh;
+}
+.home-quote h1{
+    font-size: 60px;
+    margin-top: 30%;
+}
+
+.profile-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.profile-dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+    z-index: 1;
+}
+.profile-dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+.profile-dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.profile-dropdown-content hr {
+    margin: 8px 0;
+    border: none;
+    border-top: 2px solid #525252;
+}
+.show {
+    display: block;
+}
+
+.profile-pic{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+                      /*///////////////////////////news-sec//////////////////////////////*/
+
+.news-container{
+    justify-content: space-between;
+}
+.new{
+    width: 400px;
+    height: 520px;
+    background-color: rgb(238, 238, 238);
+    border-radius: 15px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    position: relative;
+    overflow: hidden;
+}
+.new-pic{
+    width: 100%;
+    height: 60%;
+    background-size: cover;
+    border-top-right-radius: 15px;
+    border-top-left-radius: 15px;
+    transition: 0.5s;
+    position: relative;
+}
+.new-pic:after{
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    content: " ";
+    background-color: rgba(28, 16, 1, 0.5);
+    transition: 0.5s;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+.new-pic:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.new-pic-1{
+    background-image: url(../images/ChatGPT\ Image\ May\ 4\,\ 2025\,\ 07_28_03\ PM.png);
+}
+.new-pic-2{
+    background-image: url(../images/woman-getting-eye-exam-664x443.jpg);
+}
+.new-pic-3{
+    background-image: url(../images/cpr-first-aid-training-concept.jpg);
+}
+.new-title{
+    color: #27548A;
+}
+
+                      /*///////////////////////////accordion-sec//////////////////////////////*/
+.awareness-info{
+    width: 90%;
+}
+.awareness-video-container{
+    width: 25%;
+}
+.awareness-content-container{
+    width: 55%;
+}
+.awareness-content{
+    line-height: 50px;
+    color: #27548ae7;
+}
+.awareness-h2{
+    color: #27548A;
+}
+.awareness-video{
+    border-radius: 10px;
+}
+
+
+                  /*/////////////////////////// Reviews-sec  /////////////////////////////*/
+.reviews-sec, .awareness-info-sec{
+    background-color: rgb(237, 236, 236);
+    border-radius: 15px;
+}
+.rev-container h2{
+    font-size: 40px;
+}
+.stars{
+    color: #27548A;
+}
+.stars-p{
+    font-size: 13px;
+    color: rgb(115, 114, 114);
+}
+.vertical-line{
+    width: 1px;
+    height: 150px;
+    margin: 0 40px;
+    background-color: darkgrey;
+}
+.left-sec{
+    width: 9%;
+}
+
+
+.rating-bar {
+    height: 10px;
+    background-color: #dbdada;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.rating-fill {
+    height: 100%;
+    background-color: #27548A;
+}
+.reviewer-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    border-color: rgb(170, 168, 168);
+    border-width: 2px;
+    border-style: solid;
+}
+.rev-icons{
+    margin-left: auto;
+}
+.edit-btn, .delete-btn{
+    background-color: #dbdada;
+    color: black;
+    border: 0;
+    border-radius: 20px;
+}
+  
+
+
+
+                  /*/////////////////////////// Footer  /////////////////////////////*/
+footer{
+    margin-bottom: -16px;
+    padding-bottom: 30px;
+}
+.f-logo{
+    width: 40%;
+    font-size: 19px;
+    flex-grow: 3;
+}
+.f-logo-pic{
+    width: 270px;
+    margin-left: -24px;
+}
+.f-logo-p{
+    color: rgba(240, 248, 255, 0.7);
+    word-spacing: 3px;
+    font-size: 16px;
+    line-height: 26px;
+}
+.footer-title{
+    color: rgba(238, 238, 238, 0.8);
+}
+.f-ul-links a, .f-ul-links li{
+    text-decoration: none;
+    line-height: 40px;
+    color: rgba(240, 248, 255, 0.6);
+    cursor: pointer;
+}
+.f-ul-links a:hover{
+    color: rgb(231, 231, 231);
+    text-decoration: underline;
+}
+.f-ul-links{
+    list-style: none;
+}
+.footer-nav-links{
+    margin-top: 50px;
+    width: 20%;
+    flex-grow: 2;
+    padding-left: 100px;
+}
+.footer-icons{
+    flex-grow: 1;
+    margin-top: 50px;
+    text-align: center;
+}
+.footer-icons a{
+    color: rgba(240, 248, 255, 0.7);
+    font-size: 34px;
+    padding-right: 10px;
+    display: block;
+}
+.footer-icons i:hover{
+    color: rgba(152, 152, 152, 0.7);
+}
+
+
+
+
+

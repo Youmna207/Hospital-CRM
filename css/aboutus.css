@@ -1,0 +1,135 @@
+.about-main-sec{
+    height: 100vh;
+    background-color: rgb(228, 227, 227);
+}
+.about-background{
+    background-image: url(../images/21564642_web1_medical-563427_1920--1-.jpg);
+    background-size: cover;
+    width: 55%;
+    height: 100vh;
+    position: relative;
+    box-shadow: 7px 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.about-bck-overlay{
+    background-color: rgba(60, 60, 60, 0.6);
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    position: absolute;
+}
+.about-quote-container{
+    margin-top: 33%;
+    margin-left: 10%;
+}
+.about-quote{
+    color: rgb(229, 229, 229);
+    font-size: 80px;
+    text-shadow: 5px 5px 10px black;
+}
+.about-info{
+    width: 45%;
+    margin-top: 9%;
+    letter-spacing: 1px;
+    font-size: 18px;
+}
+.vision-sec-container{
+    justify-content: space-between;
+    height: 40vh;
+    margin: 120px 0;
+}
+.vision-sec-content{
+    width:43%;
+    padding-top: 5%;
+}
+.Objectives-content{
+    padding-top: 1%;
+}
+.message-p{
+    word-spacing: 2px;
+}
+.vision-sec-img{
+    background-size: cover;
+    width: 40%;
+    border-radius: 25px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transition: 0.5s;
+}
+.message-img{
+    background-image: url(../images/_Empower\ Your\ Fitness\ Journey\ with\ These\ Strategies.jfif);
+}
+.vision-img{
+    background-image: url(../images/Medicine\ and\ General\ Healthcare\ Icon\ Displayed\ on\ a\ Technology\ I\ Stock\ Image\ -\ Image\ of\ icons\,\ healthcare_\ 104272927.jfif);
+}
+.vision-content{
+    height: 50vh;
+    width:43%;
+}
+.Objectives-img{
+    background-image: url(../images/Top\ 19\ Healthcare\ Datasets_\ Key\ Open\ Datasets\ for\ ML\ Projects.jfif);
+}
+.vision-sec-container:hover .vision-sec-img{
+    transform: scale(1.1,1.1);
+}
+
+.team-sec{
+    margin-top: 10px;
+}
+.team-head{
+    font-size: 45px;
+}
+.team-container{
+    justify-content: space-evenly;
+}
+.team-member-title{
+    color: rgb(190, 99, 3);
+}
+.member-img{
+    width: 370px;
+    height: 300px;
+    border-radius: 20px;
+}
+.team-member{
+    width: 400px;
+    border-width: 2px;
+    border-color: rgb(100, 100, 100);
+    border-style: solid;
+    border-radius: 25px;
+    padding-top: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.team-icons{
+    font-size: 25px;
+}
+.about-content-sec-title{
+    color: #194781;
+
+}
+.about-content-topic{
+    line-height: 27px;
+    font-size: 20px;
+}
+
+
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.profile-pic {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.show {
+    display: block;
+}
+
+.profile-pic{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+

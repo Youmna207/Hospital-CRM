@@ -1,0 +1,42 @@
+.first-sec{
+    margin-top: 12%;
+}
+.account-pages{
+    list-style: none;
+    width: 25%;
+    justify-content: space-between;
+}
+.account-pages a{
+    text-decoration: none;
+    color: #27548A;
+    font-size: 20px;
+}
+.profile-line{
+    color: rgb(34, 34, 34);
+}
+.account-container{
+    padding-left: 34px;
+}
+input {
+    width: 500px;
+    height: 45px;
+    padding-right: 30px;
+}
+.phone-container{
+    width: 39.6%;
+}
+.lname-container, .phone-container {
+    margin-left: 100px;
+}
+.delete {
+    position: absolute;
+    top: 43px; 
+    right: 10px; 
+    cursor: pointer;
+    font-weight: bold;
+    color: #888;
+    display: none;
+}
+.email-label{
+    cursor: not-allowed;
+}

@@ -1,0 +1,54 @@
+.partners-bckground{
+    width: 100%;
+    height: 60vh;
+    background-image: url(../images/Free\ Photo\ _\ Two\ confident\ business\ man\ shaking\ hands\ during\ a\ meeting\ in\ the\ office\,\ success\,\ dealing\,\ greeting\ and\ partner\ concept.jfif);
+    background-size: cover;
+}
+.partners-bckground-overlay{
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 100%;
+    width: 100%;
+}
+.partners-title{
+    color: #e0e0e0;
+    font-size: 55px;
+}
+
+.partner-paragraph{
+    letter-spacing: 1px;
+    line-height: 30px;
+    font-size: 18px;
+}
+.partners-parent{
+    margin-top: 80px;
+}
+.partners-child{
+    justify-content: space-evenly;
+}
+.partner{
+    width: 29%;
+    min-height: 250px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+.partner-logo{
+    width: 70%;
+    margin-left: 15%;
+}
+.partner-logo-2{
+    width: 90%;
+    margin-top: 25px;
+    margin-left: 5%;
+}
+.partner-logo-3{
+    width: 30%;
+    height: 40%;
+    margin-left: 35%;
+}
+.partner-no{
+    color: #194781;
+    font-weight: bold;
+}
+.partner-branches{
+    text-decoration: none;
+}
